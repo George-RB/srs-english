@@ -12,9 +12,10 @@ export const pool = mysql.createPool({
 });
 
 
-import mysql from 'mysql2/promise';
+// import mysql from 'mysql2/promise';
 
-export const pool = mysql.createPool({
-    host: process.env.DB_HOST
-});
+// export const pool = mysql.createPool({
+//     host: process.env.DB_HOST
+// });
 
+// test fir git
