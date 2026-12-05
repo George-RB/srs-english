@@ -10,13 +10,3 @@ export const pool = mysql.createPool({
   decimalNumbers: true,
   connectionLimit: 10,
 });
-
-
-// import mysql from 'mysql2/promise';
-
-// export const pool = mysql.createPool({
-//     host: process.env.DB_HOST
-// });
-
-// test fir git
-// error in mail
