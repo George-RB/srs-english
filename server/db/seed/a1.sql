@@ -1,0 +1,22 @@
+SET NAMES utf8mb4;
+INSERT INTO cards (level, topic, front, back, example, created_at) VALUES
+('A1', 'greetings', 'Hello',    'Привет',       'Hello, how are you?',                UTC_TIMESTAMP()),
+('A1', 'greetings', 'Goodbye',  'До свидания',  'Goodbye, see you tomorrow!',         UTC_TIMESTAMP()),
+('A1', 'greetings', 'Thank you','Спасибо',      'Thank you for your help.',           UTC_TIMESTAMP()),
+('A1', 'greetings', 'Please',   'Пожалуйста',   'Please sit down.',                   UTC_TIMESTAMP()),
+('A1', 'family',    'mother',   'мама',         'My mother is a teacher.',            UTC_TIMESTAMP()),
+('A1', 'family',    'father',   'папа',         'His father works in an office.',     UTC_TIMESTAMP()),
+('A1', 'family',    'sister',   'сестра',       'I have one sister.',                 UTC_TIMESTAMP()),
+('A1', 'family',    'brother',  'брат',         'My brother is ten years old.',       UTC_TIMESTAMP()),
+('A1', 'colors',    'red',      'красный',      'The apple is red.',                  UTC_TIMESTAMP()),
+('A1', 'colors',    'blue',     'синий',        'The sky is blue.',                   UTC_TIMESTAMP()),
+('A1', 'colors',    'green',    'зелёный',      'The grass is green.',                UTC_TIMESTAMP()),
+('A1', 'numbers',   'one',      'один',         'I have one cat.',                    UTC_TIMESTAMP()),
+('A1', 'numbers',   'two',      'два',          'She has two books.',                 UTC_TIMESTAMP()),
+('A1', 'numbers',   'three',    'три',          'There are three windows.',           UTC_TIMESTAMP()),
+('A1', 'food',      'bread',    'хлеб',         'I buy bread every morning.',         UTC_TIMESTAMP()),
+('A1', 'food',      'water',    'вода',         'Can I have some water?',             UTC_TIMESTAMP()),
+('A1', 'food',      'apple',    'яблоко',       'An apple a day keeps the doctor away.', UTC_TIMESTAMP()),
+('A1', 'verbs',     'to eat',   'есть',         'I eat breakfast at 7.',              UTC_TIMESTAMP()),
+('A1', 'verbs',     'to go',    'идти',         'I go to school by bus.',             UTC_TIMESTAMP()),
+('A1', 'verbs',     'to see',   'видеть',       'I can see the mountains.',           UTC_TIMESTAMP());
