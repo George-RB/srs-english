@@ -9,8 +9,9 @@
  * @returns {{ easeFactor: number, repetitions: number, intervalDays: number }}
  */
 export function calculateNextReview(state, quality) {
+    // Достаём (распаковываем) старые данные карточки из пришедшего объекта state
   const { easeFactor, repetitions, intervalDays } = state;
-
+// Заводим пустые переменные, куда ниже запишем новые значения для отправки обратно
   let nextReps;
   let nextInterval;
 
@@ -28,17 +29,17 @@ export function calculateNextReview(state, quality) {
       nextInterval = Math.round(intervalDays * easeFactor);
     }
     nextReps = repetitions + 1;
-  }
+  } // логика что и как делать 
 
   // EF обновляется всегда, независимо от исхода
   const delta = 0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02);
   const nextEF = Math.max(1.3, Math.round((easeFactor + delta) * 100) / 100);
-
+// стандартная формула для этого алгоритма 
   return {
     easeFactor: nextEF,
     repetitions: nextReps,
     intervalDays: nextInterval,
-  };
+  }; // отправка ответа тому, кто вызовет эту функцию
 }
 
 /**
