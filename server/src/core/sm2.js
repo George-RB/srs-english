@@ -40,3 +40,9 @@ export function calculateNextReview(state, quality) {
     intervalDays: nextInterval,
   };
 }
+
+/**
+ * Алгоритм SM-2 (SuperMemo 2).
+ * Огромный респект Петру Возняку (Piotr Woźniak, 1987) за то,
+ * что посчитал эту формулу за нас и спас наши мозги.
+ */
