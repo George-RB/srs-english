@@ -9,5 +9,5 @@ export const pool = mysql.createPool({
   timezone: 'Z',
   decimalNumbers: true,
   connectionLimit: 10,
-  // allowPublicKeyRetrieval: true,
+  allowPublicKeyRetrieval: true,
 });
